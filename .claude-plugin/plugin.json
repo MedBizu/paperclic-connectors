@@ -1,6 +1,6 @@
 {
   "name": "paperclic-web",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Find scientific papers in Crossref and Europe PMC and verify references by DOI or PMID.",
   "author": {
     "name": "Tecaless"
@@ -11,6 +11,11 @@
     "citations",
     "evidence"
   ],
+  "displayName": "PaperClic",
   "repository": "https://github.com/MedBizu/paperclic-connectors",
-  "displayName": "PaperClic"
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://docs.paperclic.com/integrations/paperclic",
+  "supportUrl": "https://docs.paperclic.com/integrations/paperclic#support",
+  "privacyPolicyUrl": "https://docs.paperclic.com/integrations/paperclic/privacy",
+  "termsOfServiceUrl": "https://docs.paperclic.com/integrations/paperclic/terms"
 }

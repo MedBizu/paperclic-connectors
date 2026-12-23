@@ -11,6 +11,5 @@
     "citations",
     "evidence"
   ],
-  "logo": "assets/icon.png",
   "mcpServers": "./mcp.json"
 }
