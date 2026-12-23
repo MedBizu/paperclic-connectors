@@ -1,0 +1,13 @@
+{
+  "name": "paperclic-web",
+  "version": "0.3.0",
+  "mcpServers": {
+    "paperclic-web": {
+      "httpUrl": "https://mcp.paperclic.com/mcp",
+      "includeTools": [
+        "search",
+        "fetch"
+      ]
+    }
+  }
+}

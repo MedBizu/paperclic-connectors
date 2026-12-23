@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "paperclic-web": {
+      "type": "http",
+      "url": "https://mcp.paperclic.com/mcp"
+    }
+  }
+}

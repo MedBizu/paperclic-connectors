@@ -1,0 +1,16 @@
+{
+  "name": "paperclic-web",
+  "version": "0.3.0",
+  "description": "Find scientific papers in Crossref and Europe PMC and verify references by DOI or PMID.",
+  "author": {
+    "name": "Tecaless"
+  },
+  "homepage": "https://paperclic.com",
+  "keywords": [
+    "research",
+    "citations",
+    "evidence"
+  ],
+  "logo": "assets/icon.png",
+  "mcpServers": "./mcp.json"
+}
