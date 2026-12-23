@@ -10,5 +10,6 @@
     "research",
     "citations",
     "evidence"
-  ]
+  ],
+  "repository": "https://github.com/MedBizu/paperclic-connectors"
 }
