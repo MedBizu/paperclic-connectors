@@ -11,5 +11,6 @@
     "citations",
     "evidence"
   ],
-  "repository": "https://github.com/MedBizu/paperclic-connectors"
+  "repository": "https://github.com/MedBizu/paperclic-connectors",
+  "displayName": "PaperClic"
 }
